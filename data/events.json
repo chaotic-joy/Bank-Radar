@@ -1,27 +1,5 @@
 [
   {
-    "id": "bd3606443601",
-    "name": "FinovateFall 2026",
-    "type": "conference",
-    "organizer": "Finovate",
-    "location": "New York, NY",
-    "region": "NA",
-    "url": "https://virtuslab.com/blog/business-insights/best-fintech-conferences-second-half-2026",
-    "date": "2026-09-09",
-    "endDate": "2026-09-11"
-  },
-  {
-    "name": "BMO CEO Darryl White at Scotiabank Financials Summit",
-    "type": "conference",
-    "organizer": "Scotiabank",
-    "url": "https://www.bmo.com/main/about-bmo/investor-relations/presentations-events",
-    "location": "Canada",
-    "region": "NA",
-    "date": "2026-09-09",
-    "endDate": "2026-09-09",
-    "id": "a9ab5e8dd88d"
-  },
-  {
     "name": "Nubank U.S. launch event",
     "type": "keynote",
     "organizer": "Nubank",
