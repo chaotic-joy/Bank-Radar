@@ -1,27 +1,5 @@
 [
   {
-    "name": "Nubank U.S. launch event",
-    "type": "keynote",
-    "organizer": "Nubank",
-    "url": "https://www.crowdfundinsider.com/2026/10/318156-nubank-nu-advances-business-expansion-plans-via-us-launch-ai-credit-models-and-fintech-focused-leadership/",
-    "location": "Nu Stadium, Miami, USA",
-    "region": "NA",
-    "date": "2026-09-10",
-    "endDate": "2026-09-10",
-    "id": "533d1c36a9c3"
-  },
-  {
-    "name": "Nubank U.S. Launch Event (Nu Stadium)",
-    "type": "keynote",
-    "organizer": "Nubank",
-    "url": "https://www.americanbanker.com/news/nubank-launches-in-the-u-s-through-a-sponsor-bank",
-    "location": "Nu Stadium, Miami, FL, USA",
-    "region": "NA",
-    "date": "2026-09-10",
-    "endDate": "2026-09-10",
-    "id": "f4f7016ddcd0"
-  },
-  {
     "name": "Sibos 2026",
     "type": "conference",
     "organizer": "SWIFT",
